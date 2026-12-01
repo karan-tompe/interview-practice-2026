@@ -45,11 +45,11 @@ import UserThunkRedux from "./24012026/redux/UserThunkRedux";
 import AlbumThunk from "./24012026/redux/AlbumThunk";
 import CounterIndex from "./24012026/redux/CounterIndex";
 import AlbumPagination from "./24012026/pagination/AlbumPagination";
-import Debouncing2 from "./24012026/debouncing/Debouncing2";
+import DeboPractice from "./24012026/debouncing/DeboPractice.js";
 import Throttling2 from "./24012026/debouncing/Throttling2";
 import CrudOps2 from "./24012026/CRUD/CrudOps2";
 // import Parent from "./24012026/WiproInterview/Parent";
-import DeboPractice from "./24012026/debouncing/DeboPractice";
+import DeboPracticeWithCustomFun from "./24012026/debouncing/DeboPracticeWithCustomFun";
 import ThrotPractice from "./24012026/debouncing/ThrotPractice";
 import CRUDPractice from "./24012026/CRUD/CRUDPractice";
 import ThunkPractice from "./24012026/redux/ThunkPractice";
@@ -121,18 +121,18 @@ function App() {
         {/* <AlbumThunk /> */}
         {/* <CounterIndex /> */}
         {/* <AlbumPagination /> */}
-        {/* <Debouncing2 /> */}
         {/* <Throttling2 /> */}
         {/* <CrudOps2 /> */}
         {/* <Parent /> */}
+        {/* <DeboPracticeWithCustomFun /> */}
         {/* <DeboPractice /> */}
-        {/* <ThrotPractice /> */}
+        <ThrotPractice />
         {/* <CRUDPractice /> */}
         {/* <ThunkPractice /> */}
         {/* <TimerPractice /> */}
         {/* <PracticePagination /> */}
         {/* <PracticeCounter /> */}
-        <LikeButton />
+        {/* <LikeButton /> */}
         {/* <Calculator /> */}
         {/* <SortFilter /> */}
       </Provider>
@@ -143,7 +143,7 @@ function App() {
       {/* <ParentComp /> */}
       {/* <Main /> */}
       {/* <PracticeCalculator /> */}
-      <Comments />
+      {/* <Comments /> */}
     </div>
   );
 }

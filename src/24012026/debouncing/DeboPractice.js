@@ -1,5 +1,4 @@
-// https://jsonplaceholder.typicode.com/posts/${value}
-
+// https://jsonplaceholder.typicode.com/${text}
 import React, { useEffect, useState } from "react";
 
 const DeboPractice = () => {
@@ -9,14 +8,16 @@ const DeboPractice = () => {
     let timer;
 
     timer = setTimeout(() => {
-      fetch(`https://jsonplaceholder.typicode.com/posts/${input}`);
-    }, 1000);
+      fetch(`// https://jsonplaceholder.typicode.com/${input}`).then((res) =>
+        res.json(),
+      );
+    }, 5000);
 
-    return () => clearInterval(timer);
+    return () => clearTimeout(timer);
   }, [input]);
-
   return (
     <div>
+      <h1>DeboPractice</h1>
       <input type="text" onChange={(e) => setInput(e.target.value)} />
     </div>
   );

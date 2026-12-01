@@ -1,26 +1,25 @@
-import React from "react";
+import React, { useEffect } from "react";
+
+const throttlrFun = (fn, delay) => {
+  let lastCall = 0;
+
+  return (...args) => {
+    let now = Date.now();
+    if (now - lastCall > delay) {
+      lastCall = now;
+      fn(...args);
+    }
+  };
+};
 
 const ThrotPractice = () => {
-  const throttle = (fn, delay) => {
-    let lastCall = 0;
+  const handleClick = throttlrFun(() => console.log("Hiii Throttle"), 5000);
 
-    return (...args) => {
-      let now = new Date();
-      if (now - lastCall > delay) {
-        lastCall = now;
-        fn(...args);
-      }
-    };
-  };
-
-  const handleClick = throttle(() => {
-    console.log("Button Cliked...");
-  }, 5000);
   return (
     <div>
+      <h1>ThrotPractice</h1>
       <button onClick={handleClick}>Click</button>
     </div>
   );
 };
-
 export default ThrotPractice;
